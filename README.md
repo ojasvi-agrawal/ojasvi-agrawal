@@ -1,4 +1,22 @@
-## Hi there 👋
+# Hi there , I'm Ojasvi Agrawal 👋
+
+🎓 B.Tech CSE (Data Science) Student
+
+💻 Skills:
+-Python
+-Java
+-C
+-C++
+
+📚 Currently Learning:
+● Data Science Fundamentals
+● Git & GitHub
+
+🎯 Carrer Goal:
+To become a skilled software engineer and data scientist by building real-world projects and solving coding problems.
+📪 Contact:
+Email: ojasviagrawal6363@gmail.com
+
 
 <!--
 **ojasvi-agrawal/ojasvi-agrawal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
